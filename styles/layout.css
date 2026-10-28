@@ -38,7 +38,7 @@
   font-weight: 700;
   font-size: var(--text-lg);
   color: var(--text);
-  letter-spacing: -0.02em;
+  letter-spacing: 0.14em;
 }
 .nav-brand a:hover { color: var(--cyan); }
 .nav-brand .dot { color: var(--cyan); }
@@ -175,7 +175,7 @@
 .hero h1 {
   font-size: var(--text-hero);
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.072em;
   line-height: 0.88;
   margin-bottom: var(--space-5);
 }
