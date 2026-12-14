@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mustafa Bakir — Creative Technologist</title>
-    <meta name="description" content="Mustafa Bakir is a creative technologist and computer scientist at NYU Abu Dhabi working across robotics, interactive media, and fabrication.">
-    <meta name="keywords" content="Mustafa Bakir, creative technologist, robotics, interactive media, computer science, NYU Abu Dhabi, portfolio">
+    <title>Mustafa Bakir — Robotics &amp; Generative Image</title>
+    <meta name="description" content="Mustafa Bakir builds robots from scratch and makes distorted, machine-processed images. Student and research assistant at NYU Abu Dhabi, working across robotics, fabrication, generative code and motion graphics.">
+    <meta name="keywords" content="Mustafa Bakir, robotics, generative art, p5.js, ml5.js, motion graphics, fabrication, NYU Abu Dhabi, portfolio">
     <meta name="author" content="Mustafa Bakir">
     <meta name="theme-color" content="#0B0E14">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Mustafa Bakir — Creative Technologist">
-    <meta property="og:description" content="Robotics, interactive media, and fabrication at the crossroads of design and logic.">
+    <meta property="og:title" content="Mustafa Bakir — Robotics &amp; Generative Image">
+    <meta property="og:description" content="I build robots from zero and make images I like distorted. Everything I make passes through a machine.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/img/headshot.jpeg">
 
@@ -56,6 +56,7 @@
             <ul class="nav-menu">
                 <li><a href="#about" class="nav-link">about</a></li>
                 <li><a href="#work" class="nav-link">work</a></li>
+                <li><a href="#capstone" class="nav-link">capstone</a></li>
                 <li><a href="#contact" class="nav-link">contact</a></li>
             </ul>
         </div>
@@ -67,14 +68,21 @@
     <header id="home" class="hero">
         <canvas id="fourier-canvas" aria-hidden="true"></canvas>
         <div class="hero-inner container">
-            <p class="hero-eyebrow">multimedia designer · nyu abu dhabi</p>
+            <p class="hero-eyebrow">undergraduate student · nyu abu dhabi</p>
             <h1>
-                
                 <span class="line accent-text">Mustafa Bakir</span>
             </h1>
             <p class="hero-lead">
-                <strong>creative technologist, digital artist, multimedia designer.</strong>
+                I build <strong>robots from zero</strong> — wood, aluminium, 3D prints — and I make
+                images I like <strong>distorted</strong>. Everything I make passes through a machine,
+                and the work is about what the machine does to it on the way through.
             </p>
+            <div class="hero-roles">
+                <span>robotics &amp; fabrication</span>
+                <span>generative image</span>
+                <span>motion &amp; vfx</span>
+                <span>research assistant &times;6</span>
+            </div>
             <div class="hero-actions">
                 <a href="#work" class="btn btn-primary btn-arrow">See the work</a>
                 <a href="cv2026.pdf" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
@@ -83,37 +91,107 @@
     </header>
     </div>
 
+    <!-- The background animation isn't stock decoration — it's Mustafa's own
+         first sketch, so the page says whose it is, like a figure caption. -->
+    <aside class="credit-band">
+        <div class="container credit-inner">
+            <span class="k">behind this page</span>
+            <p>The trace above is <cite>Drawing with Fourier Transform</cite> — rotating epicycles
+               from a discrete Fourier transform, redrawing a path live. It's the first animation I
+               ever wrote, made for Intro to Interactive Media, and it's the reason I kept going.
+               <a href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">See the sketches &rarr;</a></p>
+        </div>
+    </aside>
+
     <!-- generative transition -->
     <div class="divider" aria-hidden="true"><canvas class="divider-canvas"></canvas></div>
 
     <main>
-        <!-- About — split screen: sticky portrait/generative | scrolling bio -->
+        <!-- About / artist statement — split: sticky portrait | scrolling statement -->
         <section id="about" class="section split">
             <div class="split-fixed about-fixed">
                 <canvas id="about-canvas" aria-hidden="true"></canvas>
                 <div class="split-fixed-inner">
-                    <span class="eyebrow">about</span>
+                    <span class="eyebrow">artist statement</span>
                     <div class="portrait">
                         <img src="assets/img/headshot.jpeg" alt="Mustafa Bakir" width="480" height="600" loading="lazy">
                     </div>
+                    <p class="thesis">Everything I make<br>passes through<br>a machine.</p>
                 </div>
             </div>
 
             <div class="split-scroll about-scroll">
-                <p class="about-lede reveal">
-                    I'm a multimedia designer at NYU Abu Dhabi. <span class="accent-text">I design and
-                    program intricate systems that convey messages. </span> 
-                </p>
-    
+                <div class="statement reveal">
+                    <p class="statement-meta">statement · dec 2026 · abu dhabi</p>
+
+                    <p class="lede">I build robots from zero, out of wood, aluminum, 3D-printed parts
+                       and whatever else life throws at me. I make images too, and I like them
+                       distorted. Everything I make passes through a machine: a motor driver, a
+                       microcontroller, a p5.js sketch or an After Effects timeline.
+                       <strong>My work is about what the machine does to it on the way through.</strong></p>
+
+                    <p>On the fabrication side I use Arduino and Raspberry Pi boards, servos and
+                       motors, PCBs I lay out in KiCad and parts I model in Rhino and Grasshopper. On
+                       the image side I write generative systems in p5.js and ml5.js, and then I take
+                       the output into After Effects and Cinema 4D for motion graphics and VFX. I like
+                       the heavily edited look: datamosh, hard cuts, glitch and layers on layers. I
+                       want you to feel the hours on the timeline. <em>Zach Lieberman</em>'s light and
+                       motion sketches are the work I go back to most. He gets code to move like
+                       motion design, and I hold my own sketches to that. In one recent sketch, ml5.js
+                       tracks a face and p5.js datamoshes it live. The image only snaps back when the
+                       person opens their mouth.</p>
+
+                    <p>Most of my research jobs started with a cold email. I asked professors if they
+                       needed help, and at NYU Abu Dhabi that turned into six research assistant
+                       positions across robotics, music with microcontrollers, AI in education and
+                       creative machine learning. In robotics I have mapped rooms with a
+                       LiDAR-equipped TurtleBot 4 on ROS2 and designed custom PCBs. In creative
+                       machine learning I contribute to ml5.js, the same library my sketches run on.
+                       Right now I am writing a paper on how arts and creative-computing educators can
+                       structure generative AI use in class. I am also building the next robot out of
+                       whatever is lying around the lab.</p>
+
+                    <div class="practice">
+                        <div class="practice-col">
+                            <h4>fabrication</h4>
+                            <ul>
+                                <li>Arduino · Raspberry Pi</li>
+                                <li>ROS2 · TurtleBot 4 · LiDAR</li>
+                                <li>KiCad — custom PCBs</li>
+                                <li>Rhino · Grasshopper</li>
+                                <li>Wood, aluminium, 3D print</li>
+                            </ul>
+                        </div>
+                        <div class="practice-col">
+                            <h4>image</h4>
+                            <ul>
+                                <li>p5.js · ml5.js</li>
+                                <li>After Effects · Cinema 4D</li>
+                                <li>Datamosh &amp; glitch</li>
+                                <li>Motion graphics · VFX</li>
+                            </ul>
+                        </div>
+                        <div class="practice-col">
+                            <h4>research</h4>
+                            <ul>
+                                <li>Robotics &amp; hardware</li>
+                                <li>Creative machine learning</li>
+                                <li>Music with microcontrollers</li>
+                                <li>AI in arts education</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-      
         <!-- generative transition -->
         <div class="divider" aria-hidden="true"><canvas class="divider-canvas"></canvas></div>
 
-        <!-- Work — split screen index: sticky living-schematic preview | scrolling rows -->
-        <section id="work" class="section split split--work">
+        <!-- Work — featured split index, then three rails.
+             Both live inside #work so the nav link stays active across them. -->
+        <div id="work">
+        <section class="section split split--work">
             <div class="split-fixed work-preview no-img">
                 <canvas id="work-schematic" aria-hidden="true"></canvas>
                 <div class="preview-dock">
@@ -121,7 +199,7 @@
                     <div class="preview-empty">select a project</div>
                 </div>
                 <div class="preview-meta">
-                    <span class="preview-count mono">01 / 10</span>
+                    <span class="preview-count mono">01 / 03</span>
                     <span class="preview-name">Erth</span>
                     <span class="preview-kind mono">installation · 2025</span>
                 </div>
@@ -129,7 +207,10 @@
 
             <div class="split-scroll work-index">
                 <div class="section-head reveal">
-                    <h2>Selected work</h2>
+                    <span class="eyebrow">featured</span>
+                    <h2>Three I'd show you first</h2>
+                    <p class="lead">Built pieces — a sand-buried installation, a robot, and a
+                       speculative wearable. Each one has a full case study.</p>
                 </div>
 
                 <ul class="index-list">
@@ -142,7 +223,7 @@
                             <span class="ix-title">Erth</span>
                         </span>
                         <span class="ix-kind mono">installation</span>
-                        <span class="ix-go" aria-hidden="true">→</span>
+                        <span class="ix-go" aria-hidden="true">&rarr;</span>
                     </a></li>
 
                     <li><a class="index-row" href="saulbot.html"
@@ -154,7 +235,7 @@
                             <span class="ix-title">SaulBot</span>
                         </span>
                         <span class="ix-kind mono">robotics</span>
-                        <span class="ix-go" aria-hidden="true">→</span>
+                        <span class="ix-go" aria-hidden="true">&rarr;</span>
                     </a></li>
 
                     <li><a class="index-row" href="worntobeseen.html"
@@ -166,15 +247,291 @@
                             <span class="ix-title">Worn To Be Seen</span>
                         </span>
                         <span class="ix-kind mono">speculative</span>
-                        <span class="ix-go" aria-hidden="true">→</span>
+                        <span class="ix-go" aria-hidden="true">&rarr;</span>
                     </a></li>
-
-
                 </ul>
             </div>
         </section>
 
-       
+        <!-- The three shelves: motion graphics · daily sketches · projects -->
+        <div class="shelves">
+
+            <!-- 1. Motion graphics -->
+            <section class="rail reveal" data-rail aria-labelledby="rail-motion">
+                <div class="rail-head">
+                    <div>
+                        <span class="eyebrow">shelf 01</span>
+                        <h3 id="rail-motion">Motion graphics</h3>
+                        <p class="rail-blurb">After Effects and Cinema 4D. Datamosh, hard cuts, glitch,
+                           layers on layers — I want you to feel the hours on the timeline.</p>
+                    </div>
+                    <div class="rail-controls">
+                        <span class="rail-pos mono">00 / 00</span>
+                        <button class="rail-btn rail-prev" type="button" aria-label="Previous motion graphics">&larr;</button>
+                        <button class="rail-btn rail-next" type="button" aria-label="Next motion graphics">&rarr;</button>
+                    </div>
+                </div>
+
+                <div class="rail-track" tabindex="0" role="group" aria-label="Motion graphics, scrollable">
+                    <article class="slide">
+                        <a class="slide-link" href="#contact">
+                            <div class="slide-media is-pending"><span>drop export 01</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">after effects</span>
+                                <span class="slide-title">Slot — add a piece</span>
+                                <p class="slide-note">Replace this card: swap the placeholder for a still
+                                   or a looping MP4, then retitle.</p>
+                                <span class="slide-foot"><span>pending</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="#contact">
+                            <div class="slide-media is-pending"><span>drop export 02</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">cinema 4d</span>
+                                <span class="slide-title">Slot — add a piece</span>
+                                <p class="slide-note">Replace this card: swap the placeholder for a still
+                                   or a looping MP4, then retitle.</p>
+                                <span class="slide-foot"><span>pending</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="#contact">
+                            <div class="slide-media is-pending"><span>drop export 03</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">vfx</span>
+                                <span class="slide-title">Slot — add a piece</span>
+                                <p class="slide-note">Replace this card: swap the placeholder for a still
+                                   or a looping MP4, then retitle.</p>
+                                <span class="slide-foot"><span>pending</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="#contact">
+                            <div class="slide-media is-pending"><span>drop export 04</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">datamosh</span>
+                                <span class="slide-title">Slot — add a piece</span>
+                                <p class="slide-note">Replace this card: swap the placeholder for a still
+                                   or a looping MP4, then retitle.</p>
+                                <span class="slide-foot"><span>pending</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+                <div class="rail-bar"><i></i></div>
+            </section>
+
+            <!-- 2. Daily sketches -->
+            <section class="rail reveal" data-rail aria-labelledby="rail-sketches">
+                <div class="rail-head">
+                    <div>
+                        <span class="eyebrow">shelf 02</span>
+                        <h3 id="rail-sketches">Daily sketches</h3>
+                        <p class="rail-blurb">Generative systems in p5.js and ml5.js — small, fast, and
+                           held to Zach Lieberman's standard: code that moves like motion design.
+                           <a href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">All of them live in the p5 editor &rarr;</a></p>
+                    </div>
+                    <div class="rail-controls">
+                        <span class="rail-pos mono">00 / 00</span>
+                        <button class="rail-btn rail-prev" type="button" aria-label="Previous sketch">&larr;</button>
+                        <button class="rail-btn rail-next" type="button" aria-label="Next sketch">&rarr;</button>
+                    </div>
+                </div>
+
+                <div class="rail-track" tabindex="0" role="group" aria-label="Daily sketches, scrollable">
+                    <article class="slide">
+                        <a class="slide-link" href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">
+                            <div class="slide-media is-pending"><span>face · datamosh</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">p5.js · ml5.js</span>
+                                <span class="slide-title">Mouth-open reset</span>
+                                <p class="slide-note">ml5.js tracks a face while p5.js datamoshes it live.
+                                   The image only snaps back when the person opens their mouth.</p>
+                                <span class="slide-foot"><span>p5 editor</span><span class="go">&#8599;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">
+                            <div class="slide-media is-pending"><span>epicycles</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">p5.js · dft</span>
+                                <span class="slide-title">Drawing with Fourier Transform</span>
+                                <p class="slide-note">The first animation I ever wrote. A discrete Fourier
+                                   transform turns a path into rotating epicycles that redraw it. It runs
+                                   behind the top of this page.</p>
+                                <span class="slide-foot"><span>p5 editor</span><span class="go">&#8599;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">
+                            <div class="slide-media is-pending"><span>drop sketch 03</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">p5.js</span>
+                                <span class="slide-title">Slot — add a sketch</span>
+                                <p class="slide-note">Grab a screen recording from the p5 editor, drop it
+                                   in, and point the link at the individual sketch.</p>
+                                <span class="slide-foot"><span>pending</span><span class="go">&#8599;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">
+                            <div class="slide-media is-pending"><span>drop sketch 04</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">ml5.js</span>
+                                <span class="slide-title">Slot — add a sketch</span>
+                                <p class="slide-note">Grab a screen recording from the p5 editor, drop it
+                                   in, and point the link at the individual sketch.</p>
+                                <span class="slide-foot"><span>pending</span><span class="go">&#8599;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">
+                            <div class="slide-media is-pending"><span>the whole shelf</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">archive</span>
+                                <span class="slide-title">Every sketch</span>
+                                <p class="slide-note">The running collection, unedited, in the p5 web
+                                   editor.</p>
+                                <span class="slide-foot"><span>editor.p5js.org/mb9457</span><span class="go">&#8599;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+                <div class="rail-bar"><i></i></div>
+            </section>
+
+            <!-- 3. Projects -->
+            <section class="rail reveal" data-rail aria-labelledby="rail-projects">
+                <div class="rail-head">
+                    <div>
+                        <span class="eyebrow">shelf 03</span>
+                        <h3 id="rail-projects">Projects</h3>
+                        <p class="rail-blurb">Longer builds — coursework, research and hackathon pieces.
+                           The three above are the featured cut; this is the rest of the shelf.</p>
+                    </div>
+                    <div class="rail-controls">
+                        <span class="rail-pos mono">00 / 00</span>
+                        <button class="rail-btn rail-prev" type="button" aria-label="Previous project">&larr;</button>
+                        <button class="rail-btn rail-next" type="button" aria-label="Next project">&rarr;</button>
+                    </div>
+                </div>
+
+                <div class="rail-track" tabindex="0" role="group" aria-label="Projects, scrollable">
+                    <article class="slide">
+                        <a class="slide-link" href="erth.html">
+                            <div class="slide-media"><img src="assets/projects/erth/01.jpg" alt="Erth installation" loading="lazy"></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">installation · 2025</span>
+                                <span class="slide-title">Erth</span>
+                                <p class="slide-note">A chest half-sunk in red desert sand, with a
+                                   projected dune landscape breathing behind it.</p>
+                                <span class="slide-foot"><span>case study</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="saulbot.html">
+                            <div class="slide-media"><img src="assets/projects/saulbot/01.jpg" alt="SaulBot robot" loading="lazy"></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">robotics · 2025</span>
+                                <span class="slide-title">SaulBot</span>
+                                <p class="slide-note">A robot built from scratch — frame, drivers,
+                                   electronics and all.</p>
+                                <span class="slide-foot"><span>case study</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="worntobeseen.html">
+                            <div class="slide-media"><img src="assets/projects/worn-to-be-seen/01.jpg" alt="Worn To Be Seen wearable band" loading="lazy"></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">speculative · 2025</span>
+                                <span class="slide-title">Worn To Be Seen</span>
+                                <p class="slide-note">An RFID identity band for a world where everything
+                                   about you is one wearable away.</p>
+                                <span class="slide-foot"><span>case study</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="FuturePunkGame/landing.html">
+                            <div class="slide-media is-pending"><span>order's end</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">game · dialogue system</span>
+                                <span class="slide-title">Order's End</span>
+                                <p class="slide-note">A political strategy game with a branching dialogue
+                                   prototype, built in the browser.</p>
+                                <span class="slide-foot"><span>play it</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="comtechfinal/index.html">
+                            <div class="slide-media is-pending"><span>virtiality</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">speculative web · comtech</span>
+                                <span class="slide-title">Virtiality</span>
+                                <p class="slide-note">"Beyond Connection" — a built-out speculative world
+                                   and its interfaces, as a site you walk through.</p>
+                                <span class="slide-foot"><span>visit</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="slide">
+                        <a class="slide-link" href="#contact">
+                            <div class="slide-media is-pending"><span>drop project 06</span></div>
+                            <div class="slide-body">
+                                <span class="slide-kicker">research</span>
+                                <span class="slide-title">Slot — add a project</span>
+                                <p class="slide-note">Research assistant work: ROS2 room mapping, custom
+                                   PCBs, ml5.js contributions. Add a card and a case page.</p>
+                                <span class="slide-foot"><span>pending</span><span class="go">&rarr;</span></span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+                <div class="rail-bar"><i></i></div>
+            </section>
+        </div>
+        </div><!-- /#work -->
+
+        <!-- generative transition -->
+        <div class="divider" aria-hidden="true"><canvas class="divider-canvas"></canvas></div>
+
+        <!-- Capstone -->
+        <section id="capstone" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">capstone</span>
+                    <h2>The year-long one</h2>
+                </div>
+
+                <div class="capstone-card reveal">
+                    <div>
+                        <h3>Group project</h3>
+                        <p>My capstone runs across this year. The concept, the build documentation, the
+                           process blog and the individual research paper all live on one page, and it
+                           fills up as the project goes.</p>
+                        <a href="capstone.html" class="btn btn-primary btn-arrow">Open the capstone</a>
+                    </div>
+                    <div class="capstone-rail spec-rail">
+                        <div class="spec-item"><span class="k">concept</span><span class="v">In progress</span></div>
+                        <div class="spec-item"><span class="k">documentation</span><span class="v todo-v">Spring 2027</span></div>
+                        <div class="spec-item"><span class="k">blog</span><span class="v"><a href="https://app.notion.com/p/Capstone-blog-3d324bca991f80c29b96f2999ad706ff" target="_blank" rel="noopener noreferrer">Running on Notion &#8599;</a></span></div>
+                        <div class="spec-item"><span class="k">research paper</span><span class="v todo-v">After final submission</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Contact — playful kinetic-type backdrop -->
         <section id="contact" class="section contact-section">
             <canvas id="contact-canvas" aria-hidden="true"></canvas>
@@ -182,6 +539,7 @@
                 <div class="section-head reveal">
                     <span class="eyebrow">contact</span>
                     <h2>Let's build something</h2>
+                    <p class="lead">Most of my research jobs started with a cold email. Yours can too.</p>
                 </div>
 
                 <div class="contact-grid">
@@ -208,7 +566,8 @@
                             <div class="social-links">
                                 <a class="social-link" href="mailto:mb9457@nyu.edu">mb9457@nyu.edu</a>
                                 <a class="social-link" href="https://github.com/MustafaBakir0" target="_blank" rel="noopener noreferrer">GitHub</a>
-                                <a class="social-link" href="https://editor.p5js.org/mb9457/" target="_blank" rel="noopener noreferrer">p5.js portfolio</a>
+                                <a class="social-link" href="https://editor.p5js.org/mb9457/sketches" target="_blank" rel="noopener noreferrer">p5.js sketches</a>
+                                <a class="social-link" href="cv2026.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
                             </div>
                         </div>
                     </aside>
@@ -220,12 +579,14 @@
     <footer class="footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Mustafa Bakir</p>
+            <p class="mono"><a href="#about">about</a> · <a href="#work">work</a> · <a href="capstone.html">capstone</a> · <a href="#contact">contact</a></p>
         </div>
     </footer>
 
     <script src="scripts/fourier.js"></script>
     <script src="scripts/genart.js"></script>
     <script src="scripts/main.js"></script>
+    <script src="scripts/rail.js"></script>
     <script src="scripts/scroll.js"></script>
     <script src="scripts/contact.js"></script>
     <script src="scripts/analytics.js"></script>

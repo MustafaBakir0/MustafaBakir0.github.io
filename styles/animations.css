@@ -36,7 +36,8 @@
   .nav-menu li:nth-child(1) { animation-delay: 0.15s; }
   .nav-menu li:nth-child(2) { animation-delay: 0.30s; }
   .nav-menu li:nth-child(3) { animation-delay: 0.45s; }
-  .nav-menu li:nth-child(n+4) { animation-delay: 0.6s; }
+  .nav-menu li:nth-child(4) { animation-delay: 0.60s; }
+  .nav-menu li:nth-child(n+5) { animation-delay: 0.75s; }
 }
 
 /* Hero intro on load */
@@ -47,6 +48,7 @@
 .hero-eyebrow,
 .hero h1 .line,
 .hero-lead,
+.hero-roles,
 .hero-actions,
 .hero-scroll {
   opacity: 0;
@@ -56,7 +58,8 @@
 .hero h1 .line:nth-child(1) { animation-delay: 0.30s; }
 .hero h1 .line:nth-child(2) { animation-delay: 0.42s; }
 .hero-lead         { animation-delay: 0.60s; }
-.hero-actions      { animation-delay: 0.75s; }
+.hero-roles        { animation-delay: 0.72s; }
+.hero-actions      { animation-delay: 0.85s; }
 .hero-scroll       { animation-delay: 1.0s; }
 
 @keyframes scrollPulse {
@@ -85,6 +88,7 @@
   .hero-eyebrow,
   .hero h1 .line,
   .hero-lead,
+  .hero-roles,
   .hero-actions,
   .hero-scroll,
   .nav-brand,

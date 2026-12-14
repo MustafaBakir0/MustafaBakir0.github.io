@@ -386,3 +386,68 @@
   .hero-actions { width: 100%; }
   .hero-actions .btn { flex: 1; text-align: center; }
 }
+
+/* ============================================================
+   Hero additions — role chips + the credit for the background sketch
+   ============================================================ */
+.hero-roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+.hero-roles span {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  padding: 0.45em 0.85em;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-pill);
+  background: rgba(11, 14, 20, 0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* The hero animation is Mustafa's own first sketch, so the page credits it
+   like a figure caption — a hairline band directly beneath the hero. */
+.credit-band {
+  border-top: 1px solid var(--line);
+  background: var(--ink-2);
+  padding-block: var(--space-5);
+}
+.credit-inner {
+  display: grid;
+  grid-template-columns: minmax(auto, 14ch) minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+.credit-inner .k {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--cyan);
+  padding-top: 0.2em;
+}
+.credit-inner p {
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
+  color: var(--muted);
+  max-width: 78ch;
+}
+.credit-inner cite { font-style: normal; color: var(--text); }
+@media (max-width: 620px) {
+  .credit-inner { grid-template-columns: 1fr; gap: var(--space-2); }
+}
+
+/* ============================================================
+   Work section — rails live in a normal container below the
+   featured split, so they get their own wrapper
+   ============================================================ */
+.shelves {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 5vw, 3rem);
+  /* the featured split above already supplies its own bottom padding */
+  padding-bottom: var(--section-pad);
+}
